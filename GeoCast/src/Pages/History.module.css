@@ -1,0 +1,54 @@
+.history {
+    background-color : var(--color-darkpurple50);
+    height : 100vh;
+    margin : 2rem;
+}
+.table-grid {
+    padding : 2rem;
+}
+.grid{
+    display : grid;
+    grid-template-columns :5rem 1fr 1fr 1fr 1fr 1fr;
+    border : 2px solid var(--color-white);
+}
+.header {
+    font-size : 2.3rem;
+    font-weight : 600;
+    color : var(--color-white);
+    border-right : 1px solid var(--color-white);
+    text-align : center;
+}
+.cell {
+    text-align : left;
+    color : var(--color-white);
+    border-right : 1px solid var(--color-white);
+    font-size : 1.4rem;
+    padding : 1rem;
+    
+}
+input[type='checkbox'] {
+    width : 2rem;
+    height : 2rem;
+}
+.filterbuttons {
+    /* background-color : orange; */
+    padding: 1rem;
+    margin-top : 1.2rem;
+    display : flex;
+    justify-content : flex-end;
+    margin-right : 1.2rem;
+    gap : 1.2rem;
+    
+
+}
+.filterbuttons button {
+    font-size : 1.7rem;
+    padding : 1.2rem 2rem;
+    border : none;
+    border-radius : 1.2rem;
+}
+.filterbuttons button:last-child{
+    display : flex;
+    align-items : center ;
+    gap : 0.5rem;
+}

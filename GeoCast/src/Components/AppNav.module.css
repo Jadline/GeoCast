@@ -1,0 +1,10 @@
+.nav ul li a {
+    text-decoration : none;
+    font-size : 1.8rem;
+    color : var(--color-white);
+    background-color : var( --color-mediumpurple50);
+    display : inline-block;
+    border : none;
+    border-radius : 1.2rem;
+    padding : 0.7rem 2.7rem;
+}

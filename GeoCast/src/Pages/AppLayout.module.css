@@ -1,0 +1,8 @@
+.app{
+   /* background-color : var(--color-darkpurple80); */
+    height : 100vh;
+    margin : 2rem;
+    display : grid ;
+    grid-template-columns : 0.7fr 1fr;
+    
+}

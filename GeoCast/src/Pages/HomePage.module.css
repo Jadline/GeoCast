@@ -1,0 +1,50 @@
+.homepage {
+    background-image : linear-gradient(rgba(36,42,46,0.8),rgba(36,42,46,0.8)),
+    url('/bgImage.jpg');
+    background-size : cover;
+    background-position : center;
+    height : 100vh;
+    margin : 2rem;
+
+   
+}
+/* .homepage header {
+    background-color : skyblue;
+} */
+.homepage section {
+    display : flex;
+    align-items : center;
+    justify-content : center;
+    flex-direction : column;
+    height : 85%;
+    text-align : center;
+    color : var(--color-white);
+    /* background-color : red; */
+}
+.homepage section h1 {
+    font-size : 4rem;
+    margin-bottom :3.2rem;
+}
+.homepage section p {
+    font-size : 1.8rem;
+    line-height : 1.7;
+}
+.explorebtn {
+    padding : 1.5rem 3rem;
+    margin-top : 4.5rem;
+    border-radius : 1.3rem;
+    background-color : var(--color-orchid);
+    font-size : 2rem;
+    color : var(--color-white);
+
+}
+.explorebtn:hover {
+    background-color : var(--color-orchid50);
+}
+.homepage section span {
+    color : var(--color-mediumpurple50);
+}
+
+/* header {
+    background-color : red;
+} */

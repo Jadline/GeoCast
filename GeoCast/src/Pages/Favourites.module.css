@@ -1,0 +1,56 @@
+.favourites {
+     background-color : var(--color-darkpurple50);
+    height : 100vh;
+    margin : 2rem;
+}
+.cardContainer {
+    display : flex;
+    gap : 2rem;
+    padding : 2rem;
+    margin-top : 3rem;
+
+}
+.card {
+    width : 25rem;
+    border : 1px solid var(--color-white);
+    padding : 1.2rem;
+    line-height :2.3;
+    color : var(--color-white);
+    position : relative;  
+    border-radius : 2rem;
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); */
+}
+.frost {
+  border-radius : 2rem;
+  position: absolute;
+  inset: 0; 
+  background: rgba(255, 255, 255, 0.1); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 1;
+}
+.card h2 {
+    font-size : 2rem;
+    z-index : 50;
+}
+.card h3 {
+    font-size : 1.5rem;
+}
+.card p {
+    font-size : 1.3rem;
+}
+
+.card button {
+    margin-top :1.85rem;
+    padding : 0.6rem 1.7rem;
+    border-radius : 0.8rem;
+    cursor : pointer;
+}
+.card h2,
+.card h3,
+.card p,
+.card button {
+  position: relative;
+  z-index: 1;
+}
