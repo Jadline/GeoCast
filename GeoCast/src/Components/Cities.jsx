@@ -1,12 +1,15 @@
 import styles from './Cities.module.css'
 import AppNav from './AppNav'
 import Logo from './Logo'
-function Cities () {
+import { useEffect } from 'react'
+function Cities ({mapCords}) {
+    
     return (
         <div className={styles.cities}>
             <div className={styles.appheader}>
                 <h1> <Logo/></h1>
             <AppNav/>
+           
             </div>
             <section>
                 <div className={styles.input}>

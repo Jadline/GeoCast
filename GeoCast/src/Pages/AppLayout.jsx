@@ -1,11 +1,11 @@
 import styles from './AppLayout.module.css'
 import Cities from '../Components/Cities'
 import Map from '../Components/Map'
-function AppLayout(){
+function AppLayout({onSetCords}){
     return (
         <div className={styles.app}>
            <Cities/>
-           <Map/>
+           <Map onSetCords={onSetCords}/>
         </div>
     )
 }
