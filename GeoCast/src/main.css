@@ -4,8 +4,10 @@
 :root {
     --color-mardigras : #880085;
     --color-veronica : #A020F0;
+     --color-veronica50 : #a83ceb;
     --color-darkmagenta : #8B00BB;
     --color-darkviolet : #940003;
+     --color-darkviolet50 : #f34777;
     --color-mediumpurple : #93700B;
      --color-mediumpurple50 : #deb63e;
     --color-orchid : #DA70D6;
@@ -33,4 +35,5 @@ html {
 }
 body {
     font-family: "Poppins", sans-serif;
+    min-height : 100vh;
 }

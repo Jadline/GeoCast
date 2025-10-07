@@ -1,0 +1,41 @@
+.city {
+    display : flex;
+    justify-content : space-between;
+    font-size : 1.8rem;
+    color : var(--color-white);
+    /* background-color : #4a424d; */
+    background-color : #56485c;
+    border-left : 5px solid var( --color-mediumpurple50);
+    border-radius: 7px;
+    margin-bottom : 1rem;
+    align-items : center;
+    padding-inline : 0.7rem;
+    /* max-width : 85%; */
+}
+.buttons button {
+    width : 2.5rem;
+    height :2.5rem;
+    /* background-color :var( --color-mediumpurple50); */
+    border-radius : 50%;
+    outline : none;
+    border : none;
+    cursor : pointer;
+     /* background-color : #745f7d; */
+      background-color : #966aaa;
+}
+.buttons button:last-child {
+    font-weight : 600;
+   color : var(--color-white);
+   margin-left : 0.5rem;
+}
+.cityname {
+    display : flex;
+    align-items : center;
+    gap : 1.5rem;
+}
+.countryname {
+    color : var( --color-mediumpurple50);
+}
+.cityname  h3{
+    color : var(--color-darkviolet50);
+}

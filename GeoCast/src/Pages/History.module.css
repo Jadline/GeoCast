@@ -1,6 +1,6 @@
 .history {
     background-color : var(--color-darkpurple50);
-    height : 100vh;
+   min-height : 100vh;
     margin : 2rem;
 }
 .table-grid {
@@ -8,7 +8,7 @@
 }
 .grid{
     display : grid;
-    grid-template-columns :5rem 1fr 1fr 1fr 1fr 1fr;
+    grid-template-columns :5rem 1fr 1fr 1fr 1fr 1fr 1fr;
     border : 2px solid var(--color-white);
 }
 .header {
@@ -18,18 +18,7 @@
     border-right : 1px solid var(--color-white);
     text-align : center;
 }
-.cell {
-    text-align : left;
-    color : var(--color-white);
-    border-right : 1px solid var(--color-white);
-    font-size : 1.4rem;
-    padding : 1rem;
-    
-}
-input[type='checkbox'] {
-    width : 2rem;
-    height : 2rem;
-}
+
 .filterbuttons {
     /* background-color : orange; */
     padding: 1rem;

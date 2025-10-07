@@ -1,0 +1,17 @@
+.grid{
+    display : grid;
+    grid-template-columns :5rem 1fr 1fr 1fr 1fr 1fr 1fr;
+    border : 2px solid var(--color-white);
+}
+.cell {
+    text-align : left;
+    color : var(--color-white);
+    border-right : 1px solid var(--color-white);
+    font-size : 1.4rem;
+    padding : 1rem;
+    
+}
+input[type='checkbox'] {
+    width : 2rem;
+    height : 2rem;
+}

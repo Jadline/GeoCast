@@ -1,10 +1,11 @@
 .app {
-  height: 100vh;
+  /* height: 100vh; */
   padding: 1.8rem;
   overscroll-behavior-y: none;
   display: grid;
   grid-template-columns: 0.7fr 1fr;
   position: relative;
+  min-height : 100vh;
 }
 .app {
   border: 2px solid red;
